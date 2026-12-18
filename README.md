@@ -1,81 +1,66 @@
-# FORENSIX – Digital Forensics & Evidence Investigation Platform
+## Credits & Project Team
 
-## 1. Project Introduction
+FORENSIX was developed as a collaborative academic semester project by students of the Department of Information Technology at Khwaja Fareed University of Engineering & Information Technology (KFUEIT), Rahim Yar Khan.
 
-FORENSIX is a Digital Forensics and Evidence Investigation Platform developed as a university semester project. It helps users examine digital evidence, analyze file properties, verify file integrity, and generate investigation reports.
+The project involved teamwork, coordination, research, and practical implementation of digital forensics concepts.
 
-## 2. Project Objectives
+### Project Team
 
-- To provide a platform for digital evidence examination.
-- To analyze digital files and their properties.
-- To verify evidence integrity using SHA-256 hashing.
-- To display image metadata.
-- To organize investigation records and reports.
+| Role | Name |
+|---|---|
+| Project Author / Repository Owner | Azam Iqbal |
+| Group Member | Adeel Iqbal |
+| Group Member | M. Muneeb |
+| Group Member | M. Ahmad Ayub |
 
-## 3. Key Features
+**Project Supervisor:** Mr. Huzaifa Maqbool
 
-- **Dashboard:** Provides an overview of the application.
-- **Evidence Management:** Allows users to manage digital evidence records.
-- **File Analysis:** Examines file information and properties.
-- **SHA-256 Hash Generator:** Generates cryptographic hashes.
-- **Integrity Verification:** Helps verify whether evidence files have changed.
-- **Metadata Viewer:** Displays available image metadata.
-- **Investigation Reports:** Supports investigation record reporting.
+**Department:** Information Technology
 
-## 4. Technologies Used
+**Institution:** Khwaja Fareed University of Engineering & Information Technology (KFUEIT), Rahim Yar Khan.
 
-- HTML
-- CSS
-- JavaScript
-- Browser Local Storage
-- Web Crypto API
+---
 
-## 5. Installation Guide
+## Student Information
 
-1. Download or clone the FORENSIX repository from GitHub.
-2. Extract the project files if downloaded as a ZIP.
-3. Open the project folder.
-4. Locate the `index.html` file.
-5. Open `index.html` in a modern web browser.
+### Ahmed Ayoub
 
-No separate backend server is required for the basic frontend application.
+- **Roll Number:** INFT242101014
+- **Project:** FORENSIX
+- **Role:** Group Member
+- **Department:** Information Technology
+- **Institution:** KFUEIT, Rahim Yar Khan
 
-## 6. How to Use
+### Project Participation
 
-1. Open the application in your browser.
-2. Navigate through the dashboard.
-3. Add or manage evidence records.
-4. Use the file analysis features to examine digital files.
-5. Generate SHA-256 hashes for integrity verification.
-6. View available image metadata.
-7. Access investigation reports.
+I was part of the FORENSIX development team as a group member. Through this collaborative semester project, I participated in the academic development process and gained practical exposure to digital forensics, evidence examination, file integrity verification, and web application technologies.
 
-## 7. Data Storage
+Working as part of a team provided an opportunity to understand the importance of collaboration, technical problem-solving, and applying theoretical concepts in a practical project.
 
-The application uses browser Local Storage for saving supported records. Data is stored locally in the user's browser.
+---
 
-## 8. Project Purpose
+## Project Acknowledgement
 
-This project was developed for academic learning and practical understanding of digital forensics concepts and evidence investigation techniques.
+We would like to acknowledge our project supervisor, Mr. Huzaifa Maqbool, for his guidance and academic support throughout this semester project.
 
-## 9. Author Information
+We also acknowledge the collaborative efforts of all group members who participated in the development of FORENSIX.
 
-**Student Name:** Ahmed Ayoub
+---
 
-**Roll Number:** INFT242101014
-
-**Project Name:** FORENSIX
-
-**Project Type:** University Semester Project
-
-## 10. Student Signature
+## Sign-off
 
 **Submitted By:** Ahmed Ayoub
 
 **Roll Number:** INFT242101014
 
-**Signature:** Ahmed Ayoub
+**Project Role:** Group Member
+
+**Project Title:** FORENSIX – Digital Forensics & Evidence Investigation Platform
+
+**Institution:** KFUEIT, Rahim Yar Khan
+
+**Student Signature:** Ahmed Ayoub
 
 ---
 
-Developed as part of the university semester project.
+*This project was developed as part of an academic semester project under the Department of Information Technology, KFUEIT.*
